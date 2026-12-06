@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+
+# Compiled files
+*.exe
+*.obj
+
+# CUDA generated files
+*.cubin
+*.ptx
+*.fatbin
+
+# Build directories
+Debug/
+Release/
+x64/
+x86/
